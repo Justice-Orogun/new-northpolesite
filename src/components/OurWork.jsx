@@ -8,19 +8,19 @@ const OurWork = () => {
         { 
             title: 'Virtual Cards Rental',
             description: 'We help you to easily acquire USD virtual cards, by simply renting it.',
-            image: assets.work_fitness_app
+            image: assets.app_sample_one
         },
 
         { 
             title: 'Multiple Card Ownership Option',
             description: 'With our app, you can own a VISA card, MasterCard or even both. Our app allows you to own up to 4 virtual cards thereby making your online shopping experience interesting, limitless and thrilling.',
-            image: assets.work_mobile_app
+            image: assets.app_sample_two
         },
 
          { 
             title: 'Virtual Cards Rental',
             description: 'We help you to easily acquire USD virtual cards, by simply renting it.',
-            image: assets.work_dashboard_management
+            image: assets.app_sample_three
         },
 
     ]

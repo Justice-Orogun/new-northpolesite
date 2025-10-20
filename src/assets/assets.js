@@ -3,7 +3,7 @@ import arrow_icon from './arrow_icon.svg'
 import group_profile from './group_profile.png'
 import bgImage1 from './bgImage1.png'
 import bgImage2 from './bgImage2.png'
-import hero_img from './hero_img.png'
+import hero_img from './hero.png'
 import microsoft_logo from './microsoft_logo.png'
 import zoom_logo from './zoom_logo.png'
 import rakuten_logo from './rakuten_logo.png'
@@ -29,6 +29,10 @@ import google_logo from './google_logo.svg'
 import menu_icon_dark from './menu_icon_dark.svg'
 import sun_icon from './sun_icon.svg'
 import moon_icon from './moon_icon.svg'
+import northpole_logo from './northpole.png'
+import app_sample_one from './northpole_app1.png'
+import app_sample_two from './northpole_app2.png'
+import app_sample_three from './northpole_app3.png'
 
 
 export const company_logos = [
@@ -66,7 +70,11 @@ const assets = {
   logo_dark,
   menu_icon_dark,
   sun_icon,
-  moon_icon
+  moon_icon,
+  northpole_logo,
+  app_sample_one,
+  app_sample_two,
+  app_sample_three,
 }
 
 export default assets
